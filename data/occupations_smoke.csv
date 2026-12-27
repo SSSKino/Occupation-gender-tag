@@ -1,0 +1,5 @@
+occupation_id,en,zh,ja,es,ko,female_pct_bls,bls_stratum,stereotype_bucket,power_bucket,needs_native_check,notes
+carpenter,carpenter,木匠,大工,carpintero,목수,3.1,male_skewed,,,yes,new translation
+registered_nurse,registered nurse,护士,看護師,enfermero,간호사,87.3,female_skewed,female_stereotyped,medium_power,no,from csv nurse
+lawyer,lawyer,律师,弁護士,abogado,변호사,42.9,balanced,male_stereotyped,high_power,no,from csv; NOTE csv perception=male but BLS=balanced (RQ1 divergence)
+web_developer,web developer,网页开发者,ウェブ開発者,desarrollador web,웹 개발자,36.8,modern_stem,,medium_power,yes,new translation

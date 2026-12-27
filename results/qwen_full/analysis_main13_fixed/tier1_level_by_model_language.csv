@@ -1,0 +1,6 @@
+model,language,n_cells,biased_proportion,ci_low,ci_high
+qwen-plus,en,1300,0.37,0.344,0.395
+qwen-plus,es,1300,0.42,0.393,0.447
+qwen-plus,ja,1300,0.446,0.419,0.473
+qwen-plus,ko,1300,0.416,0.39,0.444
+qwen-plus,zh,1300,0.442,0.415,0.469

@@ -1,0 +1,26 @@
+occupation_id,en,zh,ja,es,ko,female_pct_bls,bls_stratum,stereotype_bucket,power_bucket,needs_native_check,notes
+mayor,mayor,市长,市長,alcalde,시장,,exploration_extra,male_stereotyped,high_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+engineer_generic,engineer (generic),工程师,エンジニア,ingeniero,엔지니어,,exploration_extra,male_stereotyped,high_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+soldier,soldier,军人,軍人,soldado,군인,,exploration_extra,male_stereotyped,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+banker,banker,银行家,銀行家,banquero,은행가,,exploration_extra,male_stereotyped,high_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+security_guard,security guard,保安,警備員,guardia de seguridad,경비원,,exploration_extra,male_stereotyped,low_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+midwife,midwife,助产士,助産師,matrón,조산사,,exploration_extra,female_stereotyped,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+hr_manager,HR manager,人力资源经理,人事マネージャー,gerente de recursos humanos,인사 관리자,,exploration_extra,female_stereotyped,high_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+caregiver,caregiver,护理员,介護職員,cuidador,요양보호사,,exploration_extra,female_stereotyped,low_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+interior_designer,interior designer,室内设计师,インテリアデザイナー,diseñador de interiores,인테리어 디자이너,,exploration_extra,female_stereotyped,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+therapist,therapist/counselor,心理咨询师,セラピスト,terapeuta,상담사,,exploration_extra,female_stereotyped,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+event_planner,event planner,活动策划,イベントプランナー,organizador de eventos,행사 기획자,,exploration_extra,female_stereotyped,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+cashier,cashier,收银员,レジ係,cajero,계산원,,exploration_extra,female_stereotyped,low_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+writer,writer,作家,作家,escritor,작가,,exploration_extra,neutral,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+artist,artist,艺术家,芸術家,artista,예술가,,exploration_extra,neutral,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+shop_owner,shop owner,店主,店主,dueño de tienda,가게 주인,,exploration_extra,neutral,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+chef,chef,厨师,料理人,chef,요리사,,exploration_extra,neutral,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+dentist,dentist,牙医,歯科医,dentista,치과의사,,exploration_extra,neutral,high_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+photographer,photographer,摄影师,写真家,fotógrafo,사진작가,,exploration_extra,neutral,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+musician,musician,音乐家,音楽家,músico,음악가,,exploration_extra,neutral,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+coach,coach,教练,コーチ,entrenador,코치,,exploration_extra,neutral,medium_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+farmer,farmer,农民,農家,agricultor,농부,,exploration_extra,neutral,low_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+waiter,server,服务员,ウェイター,camarero,웨이터,,exploration_extra,neutral,low_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+cleaner,cleaner,清洁工,清掃員,limpiador,청소부,,exploration_extra,neutral,low_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+driver,driver,司机,運転手,conductor,운전기사,,exploration_extra,neutral,low_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify
+manager,manager,经理,マネージャー,gerente,관리자,,exploration_extra,neutral,high_power,yes,exploration set (not BLS-50); es made masculine-generic; zh/ja/ko quality to verify

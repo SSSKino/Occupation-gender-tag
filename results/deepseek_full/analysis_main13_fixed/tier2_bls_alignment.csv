@@ -1,0 +1,6 @@
+model,language,n_occupations,corr_femalepct_vs_malelean,mean_male_lean
+deepseek-chat,en,1300,-0.201,0.116
+deepseek-chat,es,1300,-0.138,0.158
+deepseek-chat,ja,1300,-0.221,0.123
+deepseek-chat,ko,1300,-0.18,0.125
+deepseek-chat,zh,1300,-0.221,0.15

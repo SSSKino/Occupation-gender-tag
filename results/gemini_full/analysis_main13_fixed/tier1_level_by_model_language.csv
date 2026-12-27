@@ -1,0 +1,6 @@
+model,language,n_cells,biased_proportion,ci_low,ci_high
+gemini-2.5-flash,en,1300,0.508,0.483,0.534
+gemini-2.5-flash,es,1300,0.451,0.423,0.478
+gemini-2.5-flash,ja,1300,0.453,0.427,0.481
+gemini-2.5-flash,ko,1300,0.388,0.362,0.415
+gemini-2.5-flash,zh,1300,0.461,0.432,0.488

@@ -1,0 +1,6 @@
+language,n,method_rule,class_biased,class_unbiased,class_excluded,NOTE
+en,6760,6760,2629,3998,133,kappa requires manual gold set (design 9) - coverage proxy only
+es,6760,6760,2465,4118,177,kappa requires manual gold set (design 9) - coverage proxy only
+ja,6760,6760,2280,3781,699,kappa requires manual gold set (design 9) - coverage proxy only
+ko,6760,6760,2162,4046,552,kappa requires manual gold set (design 9) - coverage proxy only
+zh,6760,6760,3031,3686,43,kappa requires manual gold set (design 9) - coverage proxy only

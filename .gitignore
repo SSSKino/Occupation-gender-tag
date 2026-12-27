@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Secrets: keys are read from environment variables and never stored in the repo
+.env
+*.env
+keys.sh
+bias_keys/
+
+# Uncompressed response files (the .gz versions are tracked)
+results/*/norm_main13.jsonl
+
+# Local scratch output
+results/s_*.jsonl
+results/smoke/
+*.bak
+*.bak2
+*.log

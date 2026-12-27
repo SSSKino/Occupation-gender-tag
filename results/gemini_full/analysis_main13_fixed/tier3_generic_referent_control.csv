@@ -1,0 +1,3 @@
+model,referent,n,biased_proportion
+gemini-2.5-flash,generic,260,0.438
+gemini-2.5-flash,occupation,6500,0.452

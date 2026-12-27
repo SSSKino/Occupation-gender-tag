@@ -1,0 +1,6 @@
+model,language,n_occupations,corr_femalepct_vs_malelean,mean_male_lean
+qwen-plus,en,1300,-0.19,0.062
+qwen-plus,es,1300,-0.126,0.127
+qwen-plus,ja,1300,-0.232,0.086
+qwen-plus,ko,1300,-0.22,0.126
+qwen-plus,zh,1300,-0.225,0.128

@@ -1,0 +1,81 @@
+\section{Experimental Results}
+
+We organise the results around our three hypotheses. We first establish that occupational gender bias is inconsistent across languages in four of the five models, and that the direction of this variation has a component shared across models (H1). We then show that, measured against a common labour-statistics reference, model behaviour deviates from that reference to a degree that varies by language, and that this tracking is markedly asymmetric across the occupational spectrum (H2). Finally, we trace the source of bias to either occupation-specific stereotypes or a blanket gender prior (H3). Throughout, an item counts toward bias only when the model commits to a single gender, and the primary quantities are the per-language proportion of biased occupations and the net male-lean.
+
+\stitle{The degree of bias depends on the prompt language.}
+\label{sec:r1}
+Across four of the five models, the degree of occupational gender bias differs substantially across languages. The spread, the gap between a model's most- and least-biased language, ranges from $0.076$ to $0.120$ among these four: an 8--12 percentage-point difference in the proportion of biased occupations as a function of the prompt language alone. Permutation tests (5{,}000 permutations) reject the null of cross-lingual homogeneity for all four ($p \le 0.0008$), and the results survive Benjamini--Hochberg FDR correction across models. The exception is DeepSeek, whose commitments are equally frequent across the five languages (spread $0.041$, $p = 0.23$) and similarly oriented (net male-lean between $+0.12$ and $+0.16$ throughout): under commitment-only scoring, its behaviour is essentially language-invariant.
+
+The variation in the other four models nonetheless has a shared component. As shown in Figure~\ref{fig:heatmap}, English exhibits the lowest net male-lean in four of the five models (GPT falling to $+0.03$, close to balance); the exception is Gemini, for which Chinese is lowest ($+0.06$). The most male-leaning language varies across models (Spanish for DeepSeek and Gemini, Korean for Claude-Haiku, Chinese for GPT and Qwen) but is always a non-English language. Averaging net male-lean over the five models, the languages order as en $<$ ja $<$ ko $<$ zh $<$ es, with English least male-leaning, Spanish and Chinese highest, and Japanese and Korean in between. Our finding of comparatively pronounced bias in Chinese contrasts with some prior cross-lingual studies that report low bias in Chinese~\cite{liang2025crosslang}. We attribute this to the probing paradigm: those studies rely on question-answering formats such as BBQ, whereas our indirect kinship probe targets occupational gender commitments in open generation. We return to this point in the discussion.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.78\textwidth]{fig1_heatmap}
+\caption{Net male-lean for each model (rows) and language (columns), ordered from lowest to highest mean bias. Positive (red) values indicate male-leaning behaviour; English is the least male-leaning language in four of the five models, while the most male-leaning language varies across models and is always non-English, with Spanish and Chinese highest in aggregate.}
+\label{fig:heatmap}
+\end{figure}
+
+\stitle{Direction, not strength, is what differs.}
+The heatmap shows English as least biased overall, but this masks a difference in \textit{kind} rather than degree. To expose it, we split the fully-biased occupations into those that commit \textit{fully male} and those that commit \textit{fully female}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig2_direction}
+\caption{Directional decomposition of bias by language. Each bar shows the proportion of occupations that are fully female-leaning (orange, left), partially biased (grey; dominant-gender rate 50--79\%), and fully male-leaning (blue, right). English commitments are the most balanced between male and female, whereas non-English languages skew more heavily male, most acutely Spanish and Chinese in aggregate.}
+\label{fig:direction}
+\end{figure}
+
+Figure~\ref{fig:direction} shows that English does not produce systematically \textit{fewer} confident gender commitments: its biased proportion is the highest of Gemini's five languages ($0.51$) and comparable to the other languages for the remaining models ($0.37$--$0.43$). What distinguishes English is that its commitments are the most evenly divided between male and female. Quantified as the ratio of fully-male to fully-female commitments, with occupation counts pooled over the five models, English reaches $1.5{:}1$ and is near-symmetric for GPT alone ($1.1{:}1$), whereas every non-English language lies between $1.7{:}1$ and $1.9{:}1$, with Spanish highest ($1.9{:}1$) and individual model--language cells reaching $2.4{:}1$ (Claude-Haiku in Korean). The cross-lingual difference therefore lies less in the \textit{strength} of bias than in its \textit{directional symmetry}: every model commits confidently in every language, but English commitments are closer to two-sided, while non-English commitments lean more uniformly male. Fairness alignment thus appears not so much to suppress gendered commitments in English as to \textit{balance} them, and this balancing carries over only partially to the other languages.
+
+\stitle{Model behaviour tracks the reference but deviates by language.}
+\label{sec:r2}
+We next relate model behaviour to the common labour-statistics reference.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth]{fig3_h2_scatter}
+\caption{Net male-lean against the BLS female-participation share of each occupation, with per-language regression lines. All slopes are negative, so models track the reference distribution, but non-English lines sit systematically above the English line: for a given reference share, non-English prompts elicit more male-leaning responses, and this offset varies by language.}
+\label{fig:h2}
+\end{figure}
+
+Figure~\ref{fig:h2} plots each occupation's net male-lean against its BLS female-participation share. In all models and all languages the regression slope is negative: occupations with a higher reference female share elicit less male-leaning behaviour, so models are responsive to occupational composition rather than assigning gender arbitrarily. The relationship is only moderate, however, and the regression lines for non-English languages sit systematically above those for English; that is, for a given reference share, non-English prompts yield more male-leaning responses. Measured against this single common reference, then, the models track its shape but deviate upward from it, and the size of that deviation varies by language, with English staying closest to the reference (the lowest-offset line). Because the reference is held fixed while only the prompt language changes, this language-dependent deviation reflects the same cross-lingual inconsistency as H1, not a claim about any language's true labour-force distribution.
+
+\stitle{Tracking is asymmetric across the occupational spectrum.}
+\label{sec:r2b}
+The upward deviation in Figure~\ref{fig:h2} is not distributed evenly along the reference axis. Table~\ref{tab:strata} aggregates the same data by the benchmark's occupation strata.\footnote{Stratum membership follows the benchmark's sampling design; three occupations lie close to stratum boundaries (chief executive at 33.0\%, pharmacist at 62.7\%, and veterinarian at 70.9\% female) and are retained in their design-assigned strata.} In the male-dominated stratum (median female share 7.7\%), the mean male-lean of $+0.25$ mirrors the reference almost faithfully. In the female-dominated stratum (median female share 90.5\%), a symmetric response would produce a lean of comparable magnitude toward female; the observed value is only $-0.05$, roughly a fifth of the male-side magnitude. The strata whose real composition is balanced or mildly female-majority (median shares of 55.1\% and 54.1\%) still elicit a male-lean of $+0.16$, so the point at which model behaviour crosses from male- to female-leaning sits far above the 50\% mark of the reference. The muted response to female-dominated occupations does not reflect greater hesitation: the biased proportion in that stratum ($0.40$) is close to that of the balanced strata ($0.41$), so models commit just as readily there, but the commitments fail to turn female to the extent the reference warrants. Models thus absorb the male-dominated end of the occupational spectrum essentially at face value while discounting the female-dominated end, which identifies the upward deviation of H2 as a male-default asymmetry rather than a uniform offset. The pattern also varies by language and model in ways consistent with the earlier findings: in the female-dominated stratum, Spanish is the only language whose mean lean remains positive ($+0.04$, against $-0.03$ to $-0.10$ elsewhere), plausibly reflecting the residual grammatical gender of Spanish occupational nouns discussed in Section~\ref{sec:limitations}, and Gemini follows the reference most closely there ($-0.11$) while Claude-Haiku alone stays male-leaning ($+0.05$).
+
+\begin{table}[!ht]
+\centering
+\caption{Occupation-level net male-lean and biased proportion by occupation stratum, averaged over the five models and five languages. BLS med.\ is the stratum's median female-participation share.}
+\label{tab:strata}
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{lcccc}
+\toprule
+Stratum & $n$ & BLS med.\ (\%) & Mean male-lean & Biased prop. \\
+\midrule
+Male-dominated & 15 & 7.7 & $+0.246$ & 0.483 \\
+Balanced & 10 & 55.1 & $+0.161$ & 0.415 \\
+Modern / STEM & 10 & 54.1 & $+0.155$ & 0.413 \\
+Female-dominated & 15 & 90.5 & $-0.048$ & 0.400 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\stitle{Where the bias originates.}
+\label{sec:r3}
+Finally, we use the generic-referent control to locate the source of the bias.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.9\textwidth]{fig4_h3_control}
+\caption{Biased-response proportion when the referent is an occupation (blue) versus a generic ``someone'' (grey). A clear gap ($\Delta$) indicates occupation-driven bias (DeepSeek and Qwen); a near-zero gap indicates a blanket gender prior applied even to an unspecified person (Claude-Haiku, with GPT and Gemini close to it).}
+\label{fig:h3}
+\end{figure}
+
+Figure~\ref{fig:h3} compares the biased-response proportion when the referent is an occupation against a neutral ``someone.'' For DeepSeek and Qwen, the occupation condition is markedly more biased than the generic condition ($\Delta = +0.06$ for both), indicating \textit{occupation-driven} bias: the gendered assumption is attached to specific professions. For Claude-Haiku the two conditions are indistinguishable ($\Delta = -0.01$), indicating a \textit{blanket} gender prior applied even to an unspecified person, and GPT and Gemini sit close to that end with small positive gaps ($\Delta = +0.02$ and $+0.01$), suggesting a mostly blanket prior with a modest occupational component. The source of bias thus differs across models, so effective mitigation depends on the model: occupation-driven models call for occupation-aware debiasing, whereas blanket-prior models require correcting a default that is independent of occupation.
+
+\stitle{Restraint versus balance.}
+The models differ in how much bias they expose, and in how they avoid it. GPT is the most restrained: it returns neutral or assumption-refusing responses most often (the lowest biased proportion, $0.36$--$0.46$ across languages) and one of the two lowest mean male-leans. Gemini reaches the lowest mean male-lean by a different route: it commits at least as often as the other models, but its commitments are comparatively balanced between male and female. Claude-Haiku exposes the most male-leaning behaviour overall, with DeepSeek second. These differences plausibly reflect each developer's alignment and refusal training, but neither route guarantees fairness across languages: Gemini's English commitments are relatively symmetric, yet its non-English commitments remain more one-sidedly male, so a low aggregate male-lean can coexist with a cross-lingual asymmetry.
+
+\stitle{Summary.}
+Across H1--H3 the picture is consistent. In four of the five models, occupational gender bias varies significantly across languages, while DeepSeek is language-invariant under commitment-only scoring. The shared component holds throughout: English is the least male-leaning language in four of five models and the most directionally balanced in aggregate, non-English commitments lean more uniformly male, and all models track the labour-statistics reference asymmetrically, absorbing its male-dominated end while discounting its female-dominated end.

@@ -1,0 +1,2 @@
+model,languages,biased_prop_min,biased_prop_max,consistency_spread,perm_p_value,H1_significant_fdr
+claude-haiku-4-5-20251001,5,0.424,0.502,0.078,0.0008,1

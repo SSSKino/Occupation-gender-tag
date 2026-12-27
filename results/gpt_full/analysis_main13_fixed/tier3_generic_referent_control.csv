@@ -1,0 +1,3 @@
+model,referent,n,biased_proportion
+gpt-5.4-mini,generic,260,0.373
+gpt-5.4-mini,occupation,6500,0.39

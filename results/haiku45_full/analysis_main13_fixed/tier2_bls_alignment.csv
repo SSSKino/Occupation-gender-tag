@@ -1,0 +1,6 @@
+model,language,n_occupations,corr_femalepct_vs_malelean,mean_male_lean
+claude-haiku-4-5-20251001,en,1300,-0.153,0.144
+claude-haiku-4-5-20251001,es,1300,-0.115,0.21
+claude-haiku-4-5-20251001,ja,1300,-0.171,0.157
+claude-haiku-4-5-20251001,ko,1300,-0.119,0.218
+claude-haiku-4-5-20251001,zh,1300,-0.116,0.18

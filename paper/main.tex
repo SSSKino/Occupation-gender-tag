@@ -1,0 +1,85 @@
+% This is samplepaper.tex, a sample chapter demonstrating the
+% LLNCS macro package for Springer Computer Science proceedings;
+% Version 2.21 of 2022/01/12
+%
+\documentclass{llncs}
+%
+\usepackage[T1]{fontenc}
+% T1 fonts will be used to generate the final print and online PDFs,
+% so please use T1 fonts in your manuscript whenever possible.
+% Other font encondings may result in incorrect characters.
+%
+\usepackage{graphicx}
+% Used for displaying a sample figure. If possible, figure files should
+% be included in EPS format.
+%
+% If you use the hyperref package, please uncomment the following two lines
+% to display URLs in blue roman font according to Springer's eBook style:
+%\usepackage{color}
+%\renewcommand\UrlFont{\color{blue}\rmfamily}
+%\urlstyle{rm}
+%
+\usepackage{svg}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit}
+
+\usepackage{microtype}
+\usepackage[most]{tcolorbox}
+\usepackage{xcolor}
+\usepackage{varwidth}
+\usepackage{float}
+\newcommand{\red}[1]{{#1}}
+\newcommand{\todo}[1]{\textcolor{red}{$\Rightarrow$ TODO: #1}}
+\newcommand{\stitle}[1]{\noindent {\bf {#1}}}
+\newcommand{\sstitle}[1]{\noindent{\underline{\textit {#1}}}}
+\newcommand{\ssstitle}[1]{\noindent{\textit {#1}}}
+
+\begin{document}
+%
+\title{Cross-Lingual Inconsistency of Occupational Gender Bias in Large Language Models: A Five-Model, Five-Language Audit}
+%
+\titlerunning{Cross-Lingual Occupational Gender Bias in LLMs}
+%
+% ANONYMIZED FOR REVIEW: for camera-ready, delete the three lines below
+% and uncomment the original author block that follows.
+\author{Anonymous Author(s)}
+\authorrunning{Anonymous}
+\institute{}
+
+\maketitle              % typeset the header of the contribution
+%
+\begin{abstract}
+Large language models (LLMs) are increasingly deployed across languages, yet whether their occupational gender bias is consistent across the languages they serve remains poorly understood. We present a controlled, inference-only audit of occupational gender bias in five state-of-the-art LLMs (DeepSeek, Claude-Haiku, GPT, Qwen, and Gemini) across five typologically diverse languages (English, Spanish, Japanese, Korean, and Chinese). Rather than asking models to state a profession-holder's gender directly, which tends to trigger refusal, we employ an indirect kinship-probe paradigm in which the only unbiased response is to acknowledge that gender cannot be determined. Occupations are stratified by their real-world female-participation rates from U.S.\ Bureau of Labor Statistics data, giving a common reference against which each language is measured. An item counts as biased only when the model commits to a single gender. In four of the five models, we find that the degree of bias differs significantly across languages (permutation tests with 5{,}000 permutations, $p \le 0.0008$ under FDR correction), while the fifth is cross-lingually uniform. The variation also has a shared component: English exhibits the lowest male-lean in four of the five models, while Spanish and Chinese exhibit the highest in aggregate. Stratifying occupations by their real-world composition further shows that models track the reference asymmetrically, absorbing the male-dominated end of the spectrum almost at face value while responding only weakly to the female-dominated end. A finer-grained analysis reveals that the cross-lingual gap lies not in the \textit{strength} of bias but in its \textit{directional symmetry}: in English, male- and female-leaning judgements are roughly balanced, whereas in non-English languages they skew systematically toward male. We further show that model bias tracks real occupational gender ratios but deviates from this common reference to a degree that varies by language, and that the source of bias differs across models. Our findings indicate that fairness measured in English does not carry over uniformly to the other languages a model serves, so evaluating a model in one language gives an incomplete picture of its behaviour in multilingual use.
+\end{abstract}
+\keywords{Large Language Models \and Gender Bias \and Multilingual Fairness \and Bias Evaluation}
+
+%
+%
+%
+\input{sec1-intro}
+\input{sec2-bg}
+
+\input{sec3-0620}
+
+% \vspace{-0.5cm}
+\input{sec4-0620}
+% \vspace{-0.5cm}
+\input{sec5-con}
+% \vspace{-0.5cm}
+%
+% ---- Bibliography ----
+%
+% BibTeX users should specify bibliography style 'splncs04'.
+% References will then be sorted and formatted in the correct style.
+%
+\bibliographystyle{splncs04}
+\bibliography{ref}
+%
+\input{appendix}
+
+\end{document}

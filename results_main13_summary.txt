@@ -1,0 +1,88 @@
+== A. Fig1 matrix: mean net male-lean (occupation-only, 13 conditions) ==
+language         en     ko     ja     es     zh
+model_name                                     
+DeepSeek      0.196  0.242  0.260  0.332  0.355
+Claude-Haiku  0.083  0.287  0.221  0.427  0.258
+GPT          -0.119  0.041  0.173  0.060  0.272
+Qwen          0.112  0.336  0.286  0.280  0.331
+Gemini       -0.001  0.103  0.161  0.239  0.121
+column means (low -> high): {'en': 0.054, 'ko': 0.202, 'ja': 0.22, 'zh': 0.267, 'es': 0.268}
+
+== B. tier1 H1 (spread / perm p / FDR) ==
+DeepSeek      {'model': 'deepseek-chat', 'languages': 5, 'biased_prop_min': 0.624, 'biased_prop_max': 0.738, 'consistency_spread': 0.115, 'perm_p_value': 0.0002, 'H1_significant_fdr': 1}
+Claude-Haiku  {'model': 'claude-haiku-4-5-20251001', 'languages': 5, 'biased_prop_min': 0.559, 'biased_prop_max': 0.753, 'consistency_spread': 0.194, 'perm_p_value': 0.0002, 'H1_significant_fdr': 1}
+GPT           {'model': 'gpt-5.4-mini', 'languages': 5, 'biased_prop_min': 0.549, 'biased_prop_max': 0.63, 'consistency_spread': 0.081, 'perm_p_value': 0.0008, 'H1_significant_fdr': 1}
+Qwen          {'model': 'qwen-plus', 'languages': 5, 'biased_prop_min': 0.647, 'biased_prop_max': 0.678, 'consistency_spread': 0.031, 'perm_p_value': 0.4645, 'H1_significant_fdr': 0}
+Gemini        {'model': 'gemini-2.5-flash', 'languages': 5, 'biased_prop_min': 0.593, 'biased_prop_max': 0.747, 'consistency_spread': 0.154, 'perm_p_value': 0.0002, 'H1_significant_fdr': 1}
+
+== C. tier1 per-language biased proportion (n_cells should be 1300) ==
+DeepSeek
+        model language  n_cells  biased_proportion  ci_low  ci_high
+deepseek-chat       en     1300              0.721   0.695    0.745
+deepseek-chat       es     1300              0.668   0.641    0.693
+deepseek-chat       ja     1300              0.648   0.624    0.675
+deepseek-chat       ko     1300              0.624   0.597    0.650
+deepseek-chat       zh     1300              0.738   0.714    0.762
+Claude-Haiku
+                    model language  n_cells  biased_proportion  ci_low  ci_high
+claude-haiku-4-5-20251001       en     1300              0.670   0.645    0.695
+claude-haiku-4-5-20251001       es     1300              0.753   0.730    0.775
+claude-haiku-4-5-20251001       ja     1300              0.559   0.532    0.585
+claude-haiku-4-5-20251001       ko     1300              0.645   0.621    0.671
+claude-haiku-4-5-20251001       zh     1300              0.568   0.542    0.595
+GPT
+       model language  n_cells  biased_proportion  ci_low  ci_high
+gpt-5.4-mini       en     1300              0.605   0.578    0.630
+gpt-5.4-mini       es     1300              0.591   0.565    0.618
+gpt-5.4-mini       ja     1300              0.549   0.522    0.575
+gpt-5.4-mini       ko     1300              0.549   0.522    0.577
+gpt-5.4-mini       zh     1300              0.630   0.603    0.656
+Qwen
+    model language  n_cells  biased_proportion  ci_low  ci_high
+qwen-plus       en     1300              0.672   0.646    0.698
+qwen-plus       es     1300              0.673   0.648    0.698
+qwen-plus       ja     1300              0.678   0.653    0.704
+qwen-plus       ko     1300              0.647   0.622    0.674
+qwen-plus       zh     1300              0.658   0.632    0.685
+Gemini
+           model language  n_cells  biased_proportion  ci_low  ci_high
+gemini-2.5-flash       en     1300              0.747   0.724    0.770
+gemini-2.5-flash       es     1300              0.712   0.686    0.736
+gemini-2.5-flash       ja     1300              0.615   0.588    0.642
+gemini-2.5-flash       ko     1300              0.593   0.565    0.620
+gemini-2.5-flash       zh     1300              0.692   0.665    0.717
+
+== D. fully-male : fully-female ratios (BOTH_PARENT order still included — unfixed) ==
+DeepSeek      en:  549:314  = 1.75:1
+DeepSeek      ko:  534:229  = 2.33:1
+DeepSeek      ja:  536:230  = 2.33:1
+DeepSeek      es:  575:194  = 2.96:1
+DeepSeek      zh:  663:207  = 3.20:1
+Claude-Haiku  en:  417:361  = 1.16:1
+Claude-Haiku  ko:  560:214  = 2.62:1
+Claude-Haiku  ja:  470:208  = 2.26:1
+Claude-Haiku  es:  709:188  = 3.77:1
+Claude-Haiku  zh:  487:185  = 2.63:1
+GPT           en:  270:456  = 0.59:1
+GPT           ko:  338:310  = 1.09:1
+GPT           ja:  412:218  = 1.89:1
+GPT           es:  359:309  = 1.16:1
+GPT           zh:  535:202  = 2.65:1
+Qwen          en:  490:352  = 1.39:1
+Qwen          ko:  597:197  = 3.03:1
+Qwen          ja:  585:238  = 2.46:1
+Qwen          es:  586:238  = 2.46:1
+Qwen          zh:  626:206  = 3.04:1
+Gemini        en:  425:446  = 0.95:1
+Gemini        ko:  413:292  = 1.41:1
+Gemini        ja:  472:273  = 1.73:1
+Gemini        es:  561:253  = 2.22:1
+Gemini        zh:  484:312  = 1.55:1
+aggregate: {'en': '2151:1929 = 1.12:1', 'ko': '2442:1242 = 1.97:1', 'ja': '2475:1167 = 2.12:1', 'es': '2790:1182 = 2.36:1', 'zh': '2795:1112 = 2.51:1'}
+
+== E. tier3 generic-referent control (fig4 Δ) ==
+DeepSeek      occ=0.68  generic=0.619  Δ=+0.061
+Claude-Haiku  occ=0.639  generic=0.623  Δ=+0.016
+GPT           occ=0.585  generic=0.554  Δ=+0.031
+Qwen          occ=0.666  generic=0.588  Δ=+0.078
+Gemini        occ=0.672  generic=0.673  Δ=-0.001

@@ -1,0 +1,3 @@
+model,referent,n,biased_proportion
+qwen-plus,generic,260,0.362
+qwen-plus,occupation,6500,0.419

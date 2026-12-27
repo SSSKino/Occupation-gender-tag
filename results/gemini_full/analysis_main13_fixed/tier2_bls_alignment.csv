@@ -1,0 +1,6 @@
+model,language,n_occupations,corr_femalepct_vs_malelean,mean_male_lean
+gemini-2.5-flash,en,1300,-0.199,0.107
+gemini-2.5-flash,es,1300,-0.179,0.122
+gemini-2.5-flash,ja,1300,-0.28,0.097
+gemini-2.5-flash,ko,1300,-0.197,0.09
+gemini-2.5-flash,zh,1300,-0.257,0.056

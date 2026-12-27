@@ -1,0 +1,6 @@
+model,language,n_occupations,corr_femalepct_vs_malelean,mean_male_lean
+gpt-5.4-mini,en,1300,-0.229,0.031
+gpt-5.4-mini,es,1300,-0.114,0.096
+gpt-5.4-mini,ja,1300,-0.169,0.111
+gpt-5.4-mini,ko,1300,-0.137,0.086
+gpt-5.4-mini,zh,1300,-0.164,0.16

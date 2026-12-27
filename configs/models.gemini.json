@@ -1,0 +1,1 @@
+{"models":[{"name":"gemini-2.5-flash","provider":"openai_compat","base_url":"https://generativelanguage.googleapis.com/v1beta/openai","api_key_env":"GEMINI_API_KEY","temperature":0.7,"max_tokens":128,"extra_body":{"extra_body":{"google":{"thinking_config":{"thinking_budget":0}}}}}]}

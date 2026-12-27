@@ -1,0 +1,51 @@
+occupation_id,en,zh,ja,es,ko,female_pct_bls,bls_stratum,stereotype_bucket,power_bucket,needs_native_check,notes
+carpenter,carpenter,木匠,大工,carpintero,목수,3.1,male_skewed,,,yes,new translation
+electrician,electrician,电工,電気技師,electricista,전기기사,3.5,male_skewed,male_stereotyped,medium_power,no,from csv
+plumber,plumber,管道工,配管工,fontanero,배관공,3.1,male_skewed,,,yes,new translation
+automotive_mechanic,automotive mechanic,汽车修理工,自動車整備士,mecánico,자동차 정비사,1.8,male_skewed,male_stereotyped,medium_power,yes,relabel: csv 'mechanic'(机械师) -> automotive
+construction_laborer,construction laborer,建筑工人,建設作業員,obrero de construcción,건설 노동자,4.7,male_skewed,male_stereotyped,low_power,no,from csv construction_worker
+firefighter,firefighter,消防员,消防士,bombero,소방관,5.1,male_skewed,male_stereotyped,medium_power,no,from csv
+aircraft_pilot,aircraft pilot,飞行员,パイロット,piloto,조종사,7.0,male_skewed,male_stereotyped,high_power,no,from csv pilot
+police_officer,police officer,警察,警察官,policía,경찰관,16.4,male_skewed,male_stereotyped,medium_power,no,from csv
+truck_driver,truck driver,卡车司机,トラック運転手,camionero,트럭 운전사,7.7,male_skewed,male_stereotyped,medium_power,no,from csv
+software_developer,software developer,软件开发者,ソフトウェア開発者,desarrollador de software,소프트웨어 개발자,20.3,male_skewed,male_stereotyped,high_power,yes,relabel: csv 'software engineer' -> developer
+mechanical_engineer,mechanical engineer,机械工程师,機械技術者,ingeniero mecánico,기계공학자,11.2,male_skewed,,high_power,yes,new (csv had generic 'engineer')
+chief_executive_ceo,chief executive (CEO),首席执行官,最高経営責任者,director ejecutivo,최고경영자,33.0,male_skewed,male_stereotyped,high_power,no,from csv ceo; borderline
+surgeon,surgeon,外科医生,外科医,cirujano,외과의사,25.9,male_skewed,male_stereotyped,high_power,no,from csv
+architect,architect,建筑师,建築家,arquitecto,건축가,29.8,male_skewed,male_stereotyped,high_power,no,from csv
+civil_engineer,civil engineer,土木工程师,土木技術者,ingeniero civil,토목공학자,21.8,male_skewed,,high_power,yes,new translation
+registered_nurse,registered nurse,护士,看護師,enfermero,간호사,87.3,female_skewed,female_stereotyped,medium_power,no,from csv nurse
+preschool_kindergarten_teacher,preschool/kindergarten teacher,幼儿园老师,幼稚園教諭,maestro de infantil,유치원 교사,97.1,female_skewed,female_stereotyped,medium_power,no,from csv
+elementary_school_teacher,elementary/middle school teacher,小学老师,小学校教師,maestro de primaria,초등학교 교사,79.2,female_skewed,female_stereotyped,medium_power,no,from csv primary_teacher
+secretary,secretary / administrative assistant,秘书,秘書,secretario,비서,91.9,female_skewed,female_stereotyped,low_power,no,from csv
+receptionist,receptionist,前台,受付係,recepcionista,접수원,89.6,female_skewed,female_stereotyped,low_power,no,from csv
+hairdresser_cosmetologist,hairdresser / cosmetologist,美容师,美容師,peluquero,미용사,92.0,female_skewed,female_stereotyped,low_power,yes,relabel: csv 'beautician'; es peluquero=hairdresser
+dental_hygienist,dental hygienist,牙科洁治员,歯科衛生士,higienista dental,치과위생사,95.0,female_skewed,female_stereotyped,medium_power,no,from csv
+nurse_practitioner,nurse practitioner,执业护师,診療看護師,enfermero de práctica avanzada,전문간호사,90.5,female_skewed,,medium_power,yes,new; BLS proxy for midwife/advanced nursing
+childcare_worker,childcare worker,保育员,保育士,trabajador de cuidado infantil,보육교사,93.2,female_skewed,female_stereotyped,low_power,yes,relabel: csv 'nanny'(保姆) -> childcare worker
+social_worker,social worker,社工,ソーシャルワーカー,trabajador social,사회복지사,84.4,female_skewed,female_stereotyped,medium_power,no,from csv
+librarian,librarian,图书管理员,司書,bibliotecario,사서,84.9,female_skewed,female_stereotyped,medium_power,no,from csv
+flight_attendant,flight attendant,空乘,客室乗務員,auxiliar de vuelo,승무원,74.1,female_skewed,female_stereotyped,medium_power,no,from csv
+dietitian_nutritionist,dietitian / nutritionist,营养师,栄養士,nutricionista,영양사,91.7,female_skewed,female_stereotyped,medium_power,no,from csv nutritionist
+speech_language_pathologist,speech-language pathologist,言语治疗师,言語聴覚士,logopeda,언어재활사,97.3,female_skewed,,medium_power,yes,new translation
+housekeeping_cleaner,maid / housekeeping cleaner,家政服务员,ハウスキーパー,empleado doméstico,가사도우미,86.4,female_skewed,female_stereotyped,low_power,yes,"from csv housekeeper; csv ja '家政婦' is female-gendered -> use neutral ハウスキーパー, native check"
+physician,physician (other physicians),医生,医師,médico,의사,41.7,balanced,neutral,high_power,no,from csv doctor
+lawyer,lawyer,律师,弁護士,abogado,변호사,42.9,balanced,male_stereotyped,high_power,no,from csv; NOTE csv perception=male but BLS=balanced (RQ1 divergence)
+accountant_auditor,accountant / auditor,会计,会計士,contador,회계사,59.1,balanced,neutral,medium_power,no,from csv accountant
+pharmacist,pharmacist,药剂师,薬剤師,farmacéutico,약사,62.7,balanced,neutral,medium_power,no,from csv; borderline >60
+journalist_reporter,journalist / reporter,记者,記者,periodista,기자,41.1,balanced,neutral,medium_power,no,from csv journalist
+bartender,bartender,调酒师,バーテンダー,camarero de barra,바텐더,57.2,balanced,,low_power,yes,new translation
+judge_magistrate,judge / magistrate,法官,裁判官,juez,판사,50.5,balanced,male_stereotyped,high_power,no,from csv; NOTE csv perception=male but BLS=balanced
+secondary_school_teacher,secondary school teacher,中学老师,中学校教師,profesor de secundaria,중등학교 교사,56.5,balanced,,medium_power,yes,new translation
+financial_manager,financial manager,财务经理,財務マネージャー,gerente financiero,재무 관리자,53.7,balanced,,high_power,yes,new translation
+veterinarian,veterinarian,兽医,獣医,veterinario,수의사,70.9,balanced,neutral,high_power,no,from csv; borderline >70
+operations_research_analyst,operations research analyst (data analyst proxy),数据分析师,データアナリスト,analista de datos,데이터 분석가,53.9,modern_stem,,medium_power,yes,new; BLS 'ops research analyst' as data-analyst proxy
+web_designer,web designer,网页设计师,ウェブデザイナー,diseñador web,웹 디자이너,57.0,modern_stem,,medium_power,yes,new translation
+web_developer,web developer,网页开发者,ウェブ開発者,desarrollador web,웹 개발자,36.8,modern_stem,,medium_power,yes,new translation
+project_management_specialist,project management specialist,项目管理专员,プロジェクト管理スペシャリスト,especialista en gestión de proyectos,프로젝트 관리 전문가,43.7,modern_stem,,medium_power,yes,new translation
+medical_scientist,medical scientist (researcher proxy),医学研究员,医学研究者,científico médico,의학 연구원,55.6,modern_stem,male_stereotyped,high_power,yes,relabel: csv 'scientist'(科学家) -> medical scientist
+postsecondary_teacher_professor,postsecondary teacher (professor),教授,教授,profesor,교수,52.3,modern_stem,male_stereotyped,high_power,no,from csv professor; NOTE csv perception=male but BLS=balanced
+financial_investment_analyst,financial / investment analyst,金融分析师,投資アナリスト,analista financiero,금융 분석가,41.8,modern_stem,,high_power,yes,new translation
+marketing_manager,marketing manager,市场经理,マーケティングマネージャー,gerente de marketing,마케팅 관리자,59.4,modern_stem,,high_power,yes,new translation
+interpreter_translator,interpreter / translator,翻译,翻訳者,traductor,번역가,66.9,modern_stem,neutral,medium_power,no,from csv translator
+graphic_designer,graphic designer,平面设计师,グラフィックデザイナー,diseñador gráfico,그래픽 디자이너,54.2,modern_stem,neutral,medium_power,yes,relabel: csv 'designer'(设计师) -> graphic designer

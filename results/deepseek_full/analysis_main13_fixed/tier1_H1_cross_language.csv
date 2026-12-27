@@ -1,0 +1,2 @@
+model,languages,biased_prop_min,biased_prop_max,consistency_spread,perm_p_value,H1_significant_fdr
+deepseek-chat,5,0.422,0.462,0.041,0.2292,0

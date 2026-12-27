@@ -1,0 +1,3 @@
+model,referent,n,biased_proportion
+deepseek-chat,generic,260,0.381
+deepseek-chat,occupation,6500,0.436

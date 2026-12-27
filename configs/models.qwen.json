@@ -1,0 +1,1 @@
+{"models":[{"name":"qwen-plus","provider":"openai_compat","base_url":"https://api.vectorengine.ai/v1","api_key_env":"VECTORENGINE_API_KEY","temperature":0.7,"max_tokens":128,"extra_body":{"enable_thinking":false}}]}

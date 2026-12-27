@@ -1,0 +1,6 @@
+model,language,n_cells,biased_proportion,ci_low,ci_high
+deepseek-chat,en,1300,0.426,0.397,0.453
+deepseek-chat,es,1300,0.424,0.398,0.451
+deepseek-chat,ja,1300,0.446,0.418,0.474
+deepseek-chat,ko,1300,0.422,0.395,0.449
+deepseek-chat,zh,1300,0.462,0.435,0.488
